@@ -16,7 +16,6 @@ public class Main {
 
         while (flag) {
             printActions();
-
             int choice = Integer.parseInt(scanner.nextLine());
 
             switch (choice) {
